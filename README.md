@@ -270,6 +270,7 @@ My Leetcode Solutions in Python.
 | [0189-rotate-array](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -528,4 +529,8 @@ My Leetcode Solutions in Python.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0078-subsets) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Srujan73389/DSA-Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
